@@ -57,6 +57,10 @@
   </url>
 
   <url>
+    <loc>https://eko.red/blog/cronicas-ibericas-elecciones</loc>
+  </url>
+
+  <url>
     <loc
       >https://eko.red/blog/el-apagon-electrico-llego-con-el-socialismo-del-siglo-xxi-en-venezuela</loc
     >
@@ -190,6 +194,12 @@
 
   <url>
     <loc
+      >https://eko.red/blog/regreso-de-maria-corina-machado-complico-el-juego-de-trump-y-delcy-rodriguez</loc
+    >
+  </url>
+
+  <url>
+    <loc
       >https://eko.red/blog/rusia-se-afianza-en-el-juego-geopolitico-por-latinoamerica-junto-a-venezuela-y-cuba</loc
     >
   </url>
@@ -247,7 +257,7 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/bonos</loc>
+    <loc>https://eko.red/tags/centro-de-investigaciones-populares</loc>
   </url>
 
   <url>
@@ -255,7 +265,7 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/centro-de-investigaciones-populares</loc>
+    <loc>https://eko.red/tags/bonos</loc>
   </url>
 
   <url>
@@ -287,7 +297,11 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/cronicas</loc>
+    <loc>https://eko.red/tags/crisis</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/cronicas-ibericas</loc>
   </url>
 
   <url>
@@ -296,14 +310,6 @@
 
   <url>
     <loc>https://eko.red/tags/datos</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/crimenorganizado</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/crisis</loc>
   </url>
 
   <url>
@@ -319,27 +325,11 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/drogas</loc>
+    <loc>https://eko.red/tags/cronicas</loc>
   </url>
 
   <url>
-    <loc>https://eko.red/tags/economia</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/eeuu</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/elecciones</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/energia</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/energiaydignidadhumana</loc>
+    <loc>https://eko.red/tags/crimenorganizado</loc>
   </url>
 
   <url>
@@ -347,7 +337,35 @@
   </url>
 
   <url>
+    <loc>https://eko.red/tags/drogas</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/energia</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/elecciones</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/economia</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/energiaydignidadhumana</loc>
+  </url>
+
+  <url>
     <loc>https://eko.red/tags/escritura-creativa</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/espana</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/eeuu</loc>
   </url>
 
   <url>
@@ -359,6 +377,10 @@
   </url>
 
   <url>
+    <loc>https://eko.red/tags/exploracion</loc>
+  </url>
+
+  <url>
     <loc>https://eko.red/tags/farc</loc>
   </url>
 
@@ -367,15 +389,11 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/finanzas</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/gas</loc>
-  </url>
-
-  <url>
     <loc>https://eko.red/tags/guerra</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/finanzas</loc>
   </url>
 
   <url>
@@ -391,7 +409,15 @@
   </url>
 
   <url>
+    <loc>https://eko.red/tags/hidroelectrica</loc>
+  </url>
+
+  <url>
     <loc>https://eko.red/tags/inflacion</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/gas</loc>
   </url>
 
   <url>
@@ -403,10 +429,6 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/izquierdas</loc>
-  </url>
-
-  <url>
     <loc>https://eko.red/tags/investigacion-literaria</loc>
   </url>
 
@@ -415,7 +437,11 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/hidroelectrica</loc>
+    <loc>https://eko.red/tags/kanaime</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/izquierdas</loc>
   </url>
 
   <url>
@@ -423,19 +449,15 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/libertaddeexpresion</loc>
-  </url>
-
-  <url>
     <loc>https://eko.red/tags/latinoamerica</loc>
   </url>
 
   <url>
-    <loc>https://eko.red/tags/literatura</loc>
+    <loc>https://eko.red/tags/libertaddeexpresion</loc>
   </url>
 
   <url>
-    <loc>https://eko.red/tags/literatura-negra</loc>
+    <loc>https://eko.red/tags/literatura</loc>
   </url>
 
   <url>
@@ -444,6 +466,10 @@
 
   <url>
     <loc>https://eko.red/tags/maduro</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/literatura-negra</loc>
   </url>
 
   <url>
@@ -459,11 +485,11 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/migracion</loc>
+    <loc>https://eko.red/tags/mundo</loc>
   </url>
 
   <url>
-    <loc>https://eko.red/tags/migrantesvenezolanos</loc>
+    <loc>https://eko.red/tags/migracion</loc>
   </url>
 
   <url>
@@ -471,11 +497,7 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/narcotrafico</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/novela-policiaca</loc>
+    <loc>https://eko.red/tags/migrantesvenezolanos</loc>
   </url>
 
   <url>
@@ -483,11 +505,23 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/mundo</loc>
+    <loc>https://eko.red/tags/naturaleza</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/novela-policiaca</loc>
   </url>
 
   <url>
     <loc>https://eko.red/tags/pdvsa</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/narcotrafico</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/politica</loc>
   </url>
 
   <url>
@@ -499,15 +533,7 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/politica</loc>
-  </url>
-
-  <url>
     <loc>https://eko.red/tags/revolucion-bolivariana</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/resena-literaria</loc>
   </url>
 
   <url>
@@ -523,7 +549,15 @@
   </url>
 
   <url>
+    <loc>https://eko.red/tags/resena-literaria</loc>
+  </url>
+
+  <url>
     <loc>https://eko.red/tags/socialismo</loc>
+  </url>
+
+  <url>
+    <loc>https://eko.red/tags/terrorismo</loc>
   </url>
 
   <url>
@@ -539,11 +573,7 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/venezolanosporelmundo</loc>
-  </url>
-
-  <url>
-    <loc>https://eko.red/tags/terrorismo</loc>
+    <loc>https://eko.red/tags/usaid</loc>
   </url>
 
   <url>
@@ -551,6 +581,6 @@
   </url>
 
   <url>
-    <loc>https://eko.red/tags/usaid</loc>
+    <loc>https://eko.red/tags/venezolanosporelmundo</loc>
   </url>
 </urlset>

@@ -4,7 +4,7 @@
 > proyecto). Este archivo documenta el **flujo editorial**: de un documento
 > que entregan los editores a un artículo publicado en el sitio.
 >
-> Última actualización: 11 de diciembre de 2026.
+> Última actualización: 23 de diciembre de 2026.
 
 ## 1. Regla de oro: el texto es del editor
 
@@ -12,16 +12,27 @@
 - **Se publica el texto exacto del documento.** Nunca se corrige ortografía,
   puntuación, acentuación, nombres propios, datos, cifras, hechos ni el tono.
   Los editores se encargan de mandar las correcciones.
+- **La integridad del texto no se toca ni un carácter:** no se cambian comas,
+  puntos, comillas, signos de apertura/cierre, acentos, mayúsculas ni espacios
+  internos (incluidos los dobles o triples que vengan en el Word). No se unen ni
+  se dividen palabras, oraciones ni párrafos.
 - No se reescribe, se resume, se acorta ni se "mejora" ninguna frase.
 - No se añaden subtítulos, destacados, negritas, enlaces ni énfasis que no
-  estén en el original.
+  estén en el original. Lo que sí se permite es **dar formato** a lo que ya
+  viene en el documento: párrafos, encabezados de sección (`##`), listas
+  (respetando tipo y orden), negrita/cursiva ya presentes, antetítulo y firma
+  según la estructura de §5.
 - Único cambio permitido de forma (nunca de contenido): quitar la sangría o
   tabulación inicial de los párrafos y los espacios sobrantes al final de
   línea. Los párrafos se respetan tal como vienen.
 - Si el documento trae cabecera (nombre de la serie, subtítulo, firma, título
   de la entrega, fecha), no se duplica en el cuerpo: va al frontmatter y a la
   estructura de apertura (ver §5).
-- Las dudas sobre contenido se le devuelven al editor; el agente no decide.
+- **Si se detecta un error en el original** (ortografía, puntuación, dato,
+  nombre, cifra o incoherencia interna), **no se corrige en el artículo**: se
+  deja tal cual y se reporta al editor al final del proceso (y en el PR) con
+  ubicación y sugerencia, para que el editor decida. Las dudas sobre contenido
+  se le devuelven igualmente al editor; el agente no decide.
 
 ## 2. De dónde sale el contenido
 
@@ -44,6 +55,14 @@ for p in re.findall(r'<w:p[ >].*?</w:p>', s, re.S):
 - Preferir generar el `.mdx` con un script desde el `.docx` (copiar/pegar a
   mano arriesga introducir correcciones accidentales) y luego verificar el
   texto con una comparación programa contra programa.
+- La verificación compara el `.mdx` contra los párrafos extraídos del `.docx`
+  (título, `summary`, antetítulo, firma y cuerpo) carácter por carácter,
+  quitando solo el formato Markdown y los espacios sobrantes al inicio/fin de
+  cada párrafo. Debe pasarse **siempre al terminar** y antes de hacer commit;
+  si falla, se corrige el `.mdx` hasta que coincida.
+- Ojo con Prettier: colapsa espacios internos dobles/triples. Si el original
+  los trae, no se debe pasar Prettier al `.mdx` (prevalece la integridad del
+  texto sobre el formato automático).
 
 ## 3. Ubicación y nombre del archivo
 
@@ -110,6 +129,10 @@ En este orden, y sin nada más:
   IA*`).
 - El antetítulo en negrita identifica la entrega cuando el titular es la
   cabecera de la serie.
+- Los títulos de sección que el documento trae en negrita se transcriben como
+  encabezados `##` sin alterar su texto.
+- Las listas del documento se conservan como listas Markdown respetando el
+  orden; las numeradas van como lista ordenada (`1.`, `2.`, ...).
 - La firma enlaza al Twitter del autor. El nombre debe coincidir con el
   archivo de autor.
 - El sitio ya muestra fecha, autor en el sidebar y etiquetas: no hace falta
@@ -132,7 +155,11 @@ En este orden, y sin nada más:
 ## 7. Checklist de publicación
 
 1. Extraer el texto del documento y montar `data/blog/<slug>.mdx`.
-2. Verificar programa contra programa que el cuerpo sea idéntico al original.
+2. Verificar programa contra programa que el cuerpo sea idéntico al original
+   (carácter por carácter, incluidas comas, puntos y espacios internos; ver §2).
+   Repetir esta verificación al terminar, antes del commit. Si se detectan
+   errores en el documento original, **no corregirlos**: anotarlos para
+   reportarlos al editor.
 3. Elegir imagen y escribir el crédito.
 4. Instalar dependencias si hace falta: `yarn install` (no hay `npm`).
 5. Compilar: `yarn build` (genera también `public/feed.xml` y
@@ -145,9 +172,14 @@ En este orden, y sin nada más:
    - Meta description y fecha visibles en el HTML.
 7. Si se tocó JavaScript: `yarn lint`.
 8. Commit en una rama nueva (ver §10). Husky ejecuta lint-staged (eslint +
-   prettier sobre lo cambiado).
+   prettier sobre lo cambiado); si Prettier altera espacios internos del `.mdx`
+   original, no se acepta ese cambio: se revierte o se omite el hook y se
+   vuelve a pasar la verificación de §2.
 9. Push y crear un PR contra `master` (ver §10). El editor revisa, aprueba y
    hace el merge.
+10. En la respuesta final y en el cuerpo del PR, listar los errores o dudas
+    detectados en el documento original para que los editores decidan (sin
+    haberlos corregido en el artículo).
 
 Para editar contenido con recarga automática: `yarn start`.
 
@@ -170,6 +202,12 @@ Para editar contenido con recarga automática: `yarn start`.
 - **2026-12-11** — Publicar el texto exacto del documento original. No
   corregir nada (ortografía, puntuación, datos, nombres, tono). Los editores
   se encargan de mandar las correcciones.
+- **2026-12-23** — Nunca modificar la integridad del texto del Word: ni comas,
+  ni puntos, ni ningún signo, acento, mayúscula o espacio interno; solo darle
+  formato. Al terminar de crear el artículo, volver a verificar siempre que
+  todo se transcribió correctamente. Si se encuentran errores en el original,
+  no corregirlos: mencionarlos al final del proceso para que los editores
+  decidan si los ajustan.
 - _(nuevas indicaciones se añaden debajo, con fecha)_
 
 ## 10. Ramas y pull requests
